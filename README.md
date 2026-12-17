@@ -1,4 +1,4 @@
-# 🤖 PersonaAI
+#  PersonaAI
 
 > Create intelligent AI agents that understand context, remember conversations, and provide personalized responses through video meetings and real-time chat.
 
@@ -6,32 +6,32 @@ PersonaAI is a cutting-edge platform that enables users to build, customize, and
 
 ## ✨ Features
 
-### 🎯 **AI Agent Creation**
+###  **AI Agent Creation**
 - **Custom Personalities**: Build specialized AI agents with unique expertise for any domain
 - **Contextual Memory**: Agents remember previous interactions and maintain conversation continuity
 - **Domain Expertise**: Create agents for music, fitness, technology, business, and more
 
-### 📹 **Video Meetings**
+###  **Video Meetings**
 - **Real-time Video Calls**: Have face-to-face conversations with your AI agents
 - **Advanced Voice Technology**: Powered by Stream.io for high-quality audio/video
 - **Meeting Recordings**: Automatic recording and storage of all interactions
 
-### 🧠 **Smart Conversations**
+###  **Smart Conversations**
 - **GPT-5-nano Integration**: Lightning-fast responses with the latest OpenAI models
 - **Context Awareness**: Agents understand conversation flow and maintain topic relevance
 - **Ask AI Feature**: Interactive chat during meetings for instant clarification
 
-### 📊 **Meeting Analytics**
+###  **Meeting Analytics**
 - **Auto Summaries**: AI-generated meeting summaries with key insights and action items
 - **Transcript Generation**: Complete conversation transcripts with timestamp accuracy
 - **Usage Analytics**: Track conversation patterns and agent performance metrics
 
-### 💎 **Premium Features**
+###  **Premium Features**
 - **Unlimited Agents**: Create as many AI personalities as needed
 - **Advanced Capabilities**: Enhanced AI features and priority processing
 - **Priority Support**: Dedicated support for premium subscribers
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### **Frontend**
 - **Next.js 15** with App Router architecture
